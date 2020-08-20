@@ -10,6 +10,7 @@ Una facturación respalda la salud financiera de un negocio y te ayuda a obtener
 El sistema de facturación nos facilitara a reducir el consumo de papeles que tradicionalmente se utiliza en hoja de papel para los registros de sus productos, clientes, usuarios, etc.
 El sitio web será alojado en un hosting gratuito https://es.000webhost.com/
 La dirección de nuestra sitio es  facturacionunajma.000webhostapp.com
+![maquetado](https://1drv.ms/u/s!AoVJ01CkkRJFiXqLuhsp9mHoOFwu?e=U7BALX)
 La base de datos a utilizar 
 Script 
 -- phpMyAdmin SQL Dump
