@@ -15,11 +15,12 @@
 ![](https://i.postimg.cc/VstB5H96/bd.png)
 ### Menú de registro de usuario y mostrar usuario:este solo se dará permiso al administrador mas no al supervisor ni vendedor
 ![](https://i.postimg.cc/xCtJhMMW/user.png)
-### interfaz para mostrar la lista de usuarios registrados y el administrador podrá modificar eliminar 
+### interfaz para mostrar la lista de usuarios registrados y el administrador podrá modificar eliminar y puede buscar usuarios y también del mismo pantalla podrá ir a registrar a nuevos usuarios, y estos funciones se repetirán para todos y con algunas excepciones   
 ![](https://i.postimg.cc/W4rb0r5M/mosuser.png)
 ### La parte de editar la lista de clientes sera permitido por los administradores y supervisores mas no por el vendedor y en caso de registrar, pueden registrar todos como el administrador, supervisor y cliente 
 ![](https://i.postimg.cc/Gmp1cY0c/cliente.png)
-La lista de proveedores y acciones como eliminar y editar solo sera accesible para el administrador y supervisor mas no para el vendedor
+### La lista de proveedores y acciones como eliminar y editar solo sera accesible para el administrador y supervisor mas no para el vendedor
 ![](https://i.postimg.cc/HxkMzBRq/proveedor.png)
-
+### La parte de de productos, a este parte sera accesible para todos los roles, pero con algunas excepciones, como el vendedor no podrá eliminar ni editar tampoco no le permite agregar productos 
+![](https://i.postimg.cc/KcdNchd4/product.png)
 
