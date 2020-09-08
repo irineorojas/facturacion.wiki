@@ -1,6 +1,6 @@
 # UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS
 ## FACULTAD DE INGENIERÍA DE SISTEMAS
-![plnatilla](https://postimg.cc/8JcrXPZJ)
+![](https://i.postimg.cc/FRggRYcZ/plantillafact.png)
 
 Irineo Rojas Carrasco 
  
