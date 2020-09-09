@@ -7,7 +7,7 @@
 ### El sistema de facturación nos facilitara a reducir el consumo de papeles que tradicionalmente se utiliza en hoja de papel para los registros de sus productos, clientes, usuarios, etc.
 ### El sitio web será alojado en un hosting gratuito https://es.000webhost.com/
 ### La dirección de nuestra sitio es  facturacionunajma.000webhostapp.com
-### login del sistema de facturacion
+### login del sistema de facturacion: para ingresar como administrador el usuario es: admin Password: 12345
 ![](https://i.postimg.cc/9MK6bNz0/login.png)
 ### Interfaz general del sistema d efacturacion
 ![Maquetado](https://i.postimg.cc/FRggRYcZ/plantillafact.png)
