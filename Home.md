@@ -9,12 +9,13 @@
 ### La dirección de nuestra sitio es  http://unajmafac.tonohost.com
 ### login del sistema de facturacion: para ingresar como administrador el usuario es: admin Password: 12345
 ![](https://i.postimg.cc/9MK6bNz0/login.png)
-### Interfaz general del sistema d efacturacion
-![Maquetado](https://i.postimg.cc/FRggRYcZ/plantillafact.png)
+### Interfaz general del sistema de facturación, en donde puedes navegar con mucha facilidad
+![](https://i.postimg.cc/FztqcyDq/principal.png)
 ### La base de datos a utilizar 
 ![](https://i.postimg.cc/VstB5H96/bd.png)
 ### Menú de registro de usuario y mostrar usuario:este solo se dará permiso al administrador mas no al supervisor ni vendedor
 ![](https://i.postimg.cc/xCtJhMMW/user.png)
+
 ### interfaz para mostrar la lista de usuarios registrados y el administrador podrá modificar eliminar y puede buscar usuarios y también del mismo pantalla podrá ir a registrar a nuevos usuarios, y estos funciones se repetirán para todos y con algunas excepciones   
 ![](https://i.postimg.cc/W4rb0r5M/mosuser.png)
 ### La parte de editar la lista de clientes se dará permitido solo a los administradores y supervisores mas no por al vendedor y en caso de registrar, pueden registrar todos como el administrador, supervisor y vendedor
