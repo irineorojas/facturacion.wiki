@@ -23,4 +23,10 @@
 ![](https://i.postimg.cc/HxkMzBRq/proveedor.png)
 ### La parte de de productos, a este parte sera accesible para todos los roles, pero con algunas excepciones, como el vendedor no podrá eliminar ni editar tampoco no le permite agregar productos 
 ![](https://i.postimg.cc/KcdNchd4/product.png)
-
+### la vista de venta. En este caso nos muestra la parte de buscar cliente por DNI; si el dni no existe en el base datos no se mostrara los datos del cliente en cada casilla y el boton de agregar nuevos clientes sera visible y asi para poder agregar nuevos cliente
+![](https://i.postimg.cc/D0WfDRpH/ventaNEC.png)
+### al dar clik en el boton de agregar cliente nos habilitara los campos para agregar los datos del cliente  
+![](https://i.postimg.cc/cJXnNyTL/regito.png)
+### Si es que nos el DNI existe en la base de datos, nos mostrara los datos del cliente
+![](https://i.postimg.cc/v895cjZ3/ventaSEC.png)
+## Aclaraciones: con la falta de tiempo no se pudo terminar el proyecto y ademas no esta disponible algunas funciones por el motivo de que el hosting Gratuito que se esta utilizando, en la aparte de la base de datos no nos permite crear procedimientos almacenados
