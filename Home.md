@@ -30,3 +30,5 @@
 ### Si es que nos el DNI existe en la base de datos, nos mostrara los datos del cliente
 ![](https://i.postimg.cc/v895cjZ3/ventaSEC.png)
 ## Aclaraciones: con la falta de tiempo no se pudo terminar el proyecto y ademas no esta disponible algunas funciones por el motivo de que el hosting Gratuito que se esta utilizando, en la aparte de la base de datos no nos permite crear procedimientos almacenados
+### Mostrar los datos Ingresados
+ ![](https://i.postimg.cc/t4LxqNGL/mospt.png)
